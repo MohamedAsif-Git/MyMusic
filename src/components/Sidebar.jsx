@@ -5,9 +5,9 @@ export default function Sidebar() {
   return (
     <nav className="side">
       <h1>Muse</h1>
-      <NavLink to="/" end className={l}>Library</NavLink>
-      <NavLink to="/playlists" className={l}>Moods</NavLink>
-      <NavLink to="/upload" className={l}>Upload</NavLink>
+      <NavLink to="/" end replace className={l}>Library</NavLink>
+      <NavLink to="/playlists" replace className={l}>Moods</NavLink>
+      <NavLink to="/upload" replace className={l}>Upload</NavLink>
       <button className="out" onClick={() => supabase.auth.signOut()}>Sign out</button>
     </nav>
   )
